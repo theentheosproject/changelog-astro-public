@@ -5,7 +5,7 @@
 
 *What was done to this home on GitHub, in plain words, newest first.*
 
-**Set up by a friend ([drasticstatic](https://github.com/drasticstatic) on GitHub).** Nothing here speaks for The Entheos
+**Set up by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub).** Nothing here speaks for The Entheos
 Project. His own site is <https://theentheosproject.com/>.
 
 [![Read it](https://img.shields.io/badge/read-the_record-0f6b96?style=flat-square)](https://theentheosproject.github.io/changelog-astro-public/)
